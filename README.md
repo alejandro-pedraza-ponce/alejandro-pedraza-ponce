@@ -32,7 +32,7 @@
 
 ---
 
-<h3>🌐 &nbsp;Projects</h3>
+<h3>🌐 &nbsp;Some of my Projects</h3>
 
 <ul>
 <li>
