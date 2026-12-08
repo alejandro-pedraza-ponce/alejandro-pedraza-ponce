@@ -4,14 +4,14 @@
 
 <h1 align="center">👋 Hey there, I'm Alejandro! 👋</h1>
 
-<h3 align="center">Inventory Specialist | UX Design Background | Transitioning into IT</h3>
+<h3 align="center">Inventory Specialist | UX Design Background | Process Improvement</h3>
 
 <h3>👨‍💻 &nbsp;About Me</h3>
 
 <ul>
-  <li>💻 I’m currently expanding my technical skills and working toward my first role in IT.</li>
+  <li>💻 I'm an Inventory Specialist at The Clorox Company with a background in UX design.</li>
   <br>
-  <li>📝 I’m a hands-on learner who enjoys building things, breaking things, troubleshooting problems, and finding better ways to make things work.</li>
+  <li>📝 I enjoy identifying problems, simplifying workflows, and finding better ways to get things done.</li>
   <br>
   <li>🕺 Fun fact: I dance Salsa and this is the kind of <a href="https://open.spotify.com/playlist/0JdyXwKC3tQYyc9TTc1CRX?si=1Tx08-7WRY-IKFe1xJDMVQ&utm_source=copy-link&pi=pFwm0ahNSoyLq">music I like</a>.</li>
   <br>
