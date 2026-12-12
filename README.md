@@ -59,7 +59,7 @@
 <li>
   <strong>Driven II Develop</strong> — Figma • Framer<br>
   <a href="https://driveniidevelop.framer.website/">Live Website</a> | 
-  <a href="https://www.figma.com/design/xSB0eGnKeTtGynfuIorucK/D2D-Website?node-id=2900-7893&t=5WhQwLjZv9gR8ekp-1">Figma Design</a>
+  <a href="https://www.figma.com/design/xSB0eGnKeTtGynfuIorucK/D2D-Website?node-id=6-25&p=f">Figma Design</a>
 </li>
 <br>
 
