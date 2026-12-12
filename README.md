@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="500" alt="giphy" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzNkbnJjcWE1cndzeDBmYzE3cGxsdmRxN2FvOTZxazJmMTBubjRoYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GcwvqQO0Skrn6v4650/giphy.gif" />
+  <img width="500" alt="giphy" src="gif (2).gif" />
 </p>
 
 <h1 align="center">👋 Hey there, I'm Alejandro! 👋</h1>
