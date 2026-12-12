@@ -9,9 +9,9 @@
 <h3>👨‍💻 &nbsp;About Me</h3>
 
 <ul>
-  <li>💻 I'm an Inventory Specialist at The Clorox Company with a background in UX design.</li>
+  <li>💻 I'm an Inventory Specialist at The Clorox Company with a background in UX design and coding.</li>
   <br>
-  <li>📝 I enjoy identifying problems, simplifying workflows, and finding better ways to get things done.</li>
+  <li>📝 I enjoy identifying problems, finding ways to make workflows more efficient, and creating solutions that make other people's jobs easier.</li>
   <br>
   <li>🕺 Fun fact: I dance Salsa and this is the kind of <a href="https://open.spotify.com/playlist/0JdyXwKC3tQYyc9TTc1CRX?si=1Tx08-7WRY-IKFe1xJDMVQ&utm_source=copy-link&pi=pFwm0ahNSoyLq">music I like</a>.</li>
   <br>
